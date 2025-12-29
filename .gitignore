@@ -1,0 +1,28 @@
+# ===== Java =====
+*.class
+*.log
+
+# ===== Maven =====
+target/
+
+# ===== Gradle =====
+build/
+.gradle/
+
+# ===== IDEs =====
+.idea/
+*.iml
+out/
+.project
+.classpath
+.settings/
+.vscode/
+
+# ===== Spring Boot =====
+application-local.yml
+application-dev.yml
+application-prod.yml
+
+# ===== Windows =====
+Thumbs.db
+desktop.ini
